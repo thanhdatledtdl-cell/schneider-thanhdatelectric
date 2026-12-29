@@ -8,7 +8,7 @@
 
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;background:#071827;color:#eef6fb}
-header{padding:22px 18px;background:#0a2a4a;border-bottom:3px solid #159947}h1{margin:0;font-size:26px}.sub{color:#bcd6e8;margin-top:6px}
+header{padding:22px max(18px,calc((100vw - 1180px)/2));background:#0a2a4a;border-bottom:3px solid #159947}h1{margin:0;font-size:26px}.sub{color:#bcd6e8;margin-top:6px}
 main{max-width:1180px;margin:auto;padding:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .card{background:#0d2b45;border:1px solid #1d4b73;border-radius:14px;padding:16px}.card h2{margin:0 0 8px;font-size:19px}.num{font-size:34px;font-weight:800;color:#7ee2a0}
 a{color:#8fd3ff}button,.btn{display:inline-block;background:#159947;color:#fff;border:0;border-radius:9px;padding:11px 14px;font-weight:700;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0}
@@ -64,6 +64,6 @@ async function callApi(payload){const api=$('api').value.trim();if(!api)throw ne
 async function checkApi(){try{const j=await callApi({action:'status'});$('apiMsg').innerHTML='<span class="ok">API đạt:</span> '+j.san_pham+' SP, '+j.bai_viet+' bài, '+j.danh_muc+' danh mục.'}catch(e){$('apiMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
 async function addProduct(){try{const j=await callApi({action:'addProduct',ma_hang:$('maHang').value,ten:$('tenSp').value,danh_muc:$('danhMuc').value,anh:$('anh').value,gia:$('gia').value});$('spMsg').innerHTML='<span class="ok">Đã thêm vào Sheet:</span> '+j.ma_tdl}catch(e){$('spMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
 async function addArticle(){try{const j=await callApi({action:'addArticle',tieu_de:$('tieuDe').value,danh_muc:$('danhMucBai').value,mo_ta:$('moTa').value,anh:$('anhBai').value});$('baiMsg').innerHTML='<span class="ok">Đã thêm bài vào Sheet:</span> '+j.slug}catch(e){$('baiMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
-fetch('/sitemap.xml').then(r=>{ $('live').innerHTML=r.ok?'<span class="ok">Web/sitemap đang mở được.</span>':'<span class="bad">Sitemap lỗi '+r.status+'</span>'}).catch(e=>{$('live').textContent='Chưa kiểm tra được web.'});
-if(location.protocol==='https:')$('https').innerHTML='<span class="ok">HTTPS đã bật</span>';
+fetch('http://schneider.thanhdatelectric.com/sitemap.xml').then(r=>{ $('live').innerHTML=r.ok?'<span class="ok">Web/sitemap đang mở được.</span>':'<span class="bad">Sitemap lỗi '+r.status+'</span>'}).catch(e=>{$('live').textContent='Chưa kiểm tra được web.'});
+fetch('https://schneider.thanhdatelectric.com/',{mode:'no-cors'}).then(()=>{$('https').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>'}).catch(()=>{});
 </script></body></html>
