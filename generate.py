@@ -28,7 +28,7 @@ CATEGORIES = [
 CAT = {c[0]: c for c in CATEGORIES}
 
 CSS = """
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#17202a;line-height:1.6;background:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;color:#17202a;line-height:1.6;background:#fff}
 a{color:#0b6e2f;text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
 header.site{background:#fff;border-bottom:3px solid #009639;position:sticky;top:0;z-index:50}
@@ -104,6 +104,10 @@ def layout(title, meta, canonical, h1, main, og_image="", schemas=None, breadcru
     return f"""<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <title>{esc(title)}</title><meta name="description" content="{esc(meta)}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(meta)}">
