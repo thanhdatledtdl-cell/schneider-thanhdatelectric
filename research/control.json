@@ -1,0 +1,137 @@
+[
+  {
+    "category_slug": "contactor",
+    "image_url": "",
+    "line": "TeSys Deca LC1D",
+    "sku": "LC1D09M7",
+    "source_url": "https://www.se.com/vn/vi/product/LC1D09M7/",
+    "specs_note": "3P(3NO), AC-3/3e, <=440V, 9A, coil 220V AC 50/60Hz, screw clamp terminals; description: 9A/690V AC-3/3e (4kW/400V), 1NO+1NC built-in auxiliary contacts",
+    "title_source": "LC1D09M7 - Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 9A, 220V AC 50/60Hz coil, screw clamp terminals"
+  },
+  {
+    "category_slug": "contactor",
+    "image_url": "",
+    "line": "TeSys Deca LC1D",
+    "sku": "LC1D12M7",
+    "source_url": "https://www.se.com/vn/vi/product/LC1D12M7/",
+    "specs_note": "3P(3NO), AC-3/3e, <=440V, 12A, coil 220V AC 50/60Hz, screw clamp terminals; description: 12A/690V AC-3/3e (5.5kW@400V), 1NO+1NC built-in auxiliary contacts",
+    "title_source": "LC1D12M7 - Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 12A, 220V AC 50/60Hz coil, screw clamp terminals"
+  },
+  {
+    "category_slug": "contactor",
+    "image_url": "",
+    "line": "TeSys Deca LC1D",
+    "sku": "LC1D18M7",
+    "source_url": "https://www.se.com/vn/vi/product/LC1D18M7/",
+    "specs_note": "3P(3NO), AC-3/3e, <=440V, 18A, coil 220V AC 50/60Hz, screw clamp terminals; description: 18A/690V AC-3/3e (7.5kW@400V), 1NO+1NC built-in auxiliary contacts",
+    "title_source": "LC1D18M7 - Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 18A, 220V AC 50/60Hz coil, screw clamp terminals"
+  },
+  {
+    "category_slug": "contactor",
+    "image_url": "",
+    "line": "TeSys Deca LC1D",
+    "sku": "LC1D25M7",
+    "source_url": "https://www.se.com/vn/vi/product/LC1D25M7/",
+    "specs_note": "3P(3NO), AC-3/3e, <=440V, 25A, coil 220V AC 50/60Hz, screw clamp terminals; description: 25A/690V AC-3/3e (11kW/400V), 1NO+1NC built-in auxiliary contacts",
+    "title_source": "LC1D25M7 - Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 25A, 220V AC 50/60Hz coil, screw clamp terminals"
+  },
+  {
+    "category_slug": "contactor",
+    "image_url": "",
+    "line": "TeSys Deca LC1D",
+    "sku": "LC1D32M7",
+    "source_url": "https://www.se.com/vn/vi/product/LC1D32M7/",
+    "specs_note": "3P(3NO), AC-3/3e, <=440V, 32A, coil 220V AC 50/60Hz, screw clamp terminals; description: 32A/690V AC-3/3e (15kW@400V), 1NO+1NC built-in auxiliary contacts",
+    "title_source": "LC1D32M7 - Contactor, TeSys Deca, 3P(3NO), AC-3/3e, <=440V, 32A, 220V AC 50/60Hz coil, screw clamp terminals"
+  },
+  {
+    "category_slug": "bao-ve-dong-co",
+    "image_url": "",
+    "line": "TeSys Deca LRD",
+    "sku": "LRD14",
+    "source_url": "https://www.se.com/vn/vi/product/LRD14/",
+    "specs_note": "690VAC, thermal setting range 7-10A, 1NO+1NC, tripping class 10A, screw clamp; description: 10A/690V, for protection of 3-phase motors 4kW@400V",
+    "title_source": "LRD14 - Thermal overload relay, TeSys Deca, 690VAC, 7 to 10A, 1NO+1NC, class 10A, screw clamp"
+  },
+  {
+    "category_slug": "bao-ve-dong-co",
+    "image_url": "",
+    "line": "TeSys Deca GV2",
+    "sku": "GV2ME10",
+    "source_url": "https://www.se.com/vn/vi/product/GV2ME10/",
+    "specs_note": "3P, thermal setting range 4-6.3A, thermal magnetic, screw clamp terminals, button control; description: 6.3A/690V, 2.2kW@400V, magnetic tripping at 13xIn, Icu 100kA@400V",
+    "title_source": "GV2ME10 - Motor circuit breaker, TeSys Deca, 3P, 4 to 6.3A, thermal magnetic, screw clamp terminals, button control"
+  },
+  {
+    "category_slug": "bao-ve-dong-co",
+    "image_url": "",
+    "line": "TeSys Deca GV2",
+    "sku": "GV2ME14",
+    "source_url": "https://www.se.com/vn/vi/product/GV2ME14/",
+    "specs_note": "3P, thermal setting range 6-10A, thermal magnetic, screw clamp terminals, button control; description: 10A/690V, 3-4kW@400V, magnetic tripping at 13xIn, Icu 100kA@400V",
+    "title_source": "GV2ME14 - Motor circuit breaker, TeSys Deca, 3P, 6 to 10A, thermal magnetic, screw clamp terminals, button control"
+  },
+  {
+    "category_slug": "nut-nhan-den-bao",
+    "image_url": "",
+    "line": "Harmony XB4",
+    "sku": "XB4BA31",
+    "source_url": "https://www.se.com/vn/vi/product/XB4BA31/",
+    "specs_note": "Metal, flush, green, 22mm, spring return, unmarked, 1NO",
+    "title_source": "XB4BA31 - Push button, metal, Harmony XB4, flush, green, 22mm, spring return, unmarked, 1NO"
+  },
+  {
+    "category_slug": "nut-nhan-den-bao",
+    "image_url": "",
+    "line": "Harmony XB4",
+    "sku": "XB4BA42",
+    "source_url": "https://www.se.com/vn/vi/product/XB4BA42/",
+    "specs_note": "Metal, flush, red, 22mm, spring return, unmarked, 1NC",
+    "title_source": "XB4BA42 - Push button, Harmony XB4, metal, flush, red, 22mm, spring return, unmarked, 1NC"
+  },
+  {
+    "category_slug": "nut-nhan-den-bao",
+    "image_url": "",
+    "line": "Harmony XB5",
+    "sku": "XB5AA31",
+    "source_url": "https://www.se.com/vn/vi/product/XB5AA31/",
+    "specs_note": "Plastic, flush, green, 22mm, spring return, unmarked, 1NO",
+    "title_source": "XB5AA31 - Push button, Harmony XB5, plastic, flush, green, 22mm, spring return, unmarked, 1NO"
+  },
+  {
+    "category_slug": "nut-nhan-den-bao",
+    "image_url": "",
+    "line": "Harmony XB7",
+    "sku": "XB7NA31",
+    "source_url": "https://www.se.com/vn/vi/product/XB7NA31/",
+    "specs_note": "Monolithic, plastic, green, 22mm, spring return, unmarked, 1NO",
+    "title_source": "XB7NA31 - Monolithic push button, Harmony XB7, plastic, green, 22mm, spring return, unmarked, 1NO"
+  },
+  {
+    "sku": "XB4BVM3",
+    "title_source": "Pilot light, Harmony XB4, metal, green, 22mm, universal LED, plain lens, 230...240V AC",
+    "category_slug": "nut-nhan-den-bao",
+    "line": "Harmony XB4",
+    "source_url": "https://www.se.com/vn/vi/product/XB4BVM3/",
+    "image_url": "",
+    "specs_note": "Đèn báo LED xanh lá 22mm, 230-240V AC; cảm biến XS/XU không có trang VN nên thay bằng đèn báo/contactor/GV2"
+  },
+  {
+    "sku": "LC1D40M7",
+    "title_source": "Contactor, TeSys Deca, 3P(3NO), AC-3, 40A, 220V AC 50/60Hz coil, screw clamp terminals",
+    "category_slug": "contactor",
+    "line": "TeSys Deca LC1D",
+    "source_url": "https://www.se.com/vn/vi/product/LC1D40M7/",
+    "image_url": "",
+    "specs_note": "3P 40A AC-3, cuộn hút 220V AC (theo mô tả trang VN)"
+  },
+  {
+    "sku": "GV2ME16",
+    "title_source": "Motor circuit breaker, TeSys Deca, 3P, 9 to 14A, thermal magnetic, screw clamp terminals, button control",
+    "category_slug": "bao-ve-dong-co",
+    "line": "TeSys Deca GV2",
+    "source_url": "https://www.se.com/vn/vi/product/GV2ME16/",
+    "image_url": "",
+    "specs_note": "3P chỉnh nhiệt 9-14A"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "category_slug": "bien-tan",
+    "image_url": null,
+    "line": "Altivar ATV12",
+    "sku": "ATV12H075M2",
+    "source_url": "https://www.se.com/vn/vi/product/ATV12H075M2/",
+    "specs_note": "0.75kW/1hp, 200-240V AC, 1 phase, with heat sink; advanced PID and catch on the fly functions (trang VN).",
+    "title_source": "variable speed drive, Altivar 12, 0.75kW, 1hp, 200 to 240V, 1 phase, with heat sink"
+  },
+  {
+    "category_slug": "bien-tan",
+    "image_url": null,
+    "line": "Altivar ATV12",
+    "sku": "ATV12HU15M2",
+    "source_url": "https://www.se.com/vn/vi/product/ATV12HU15M2/",
+    "specs_note": "1.5kW/2hp, 200-240V AC, 1 phase, with heat sink; advanced PID and catch on the fly functions (trang VN).",
+    "title_source": "variable speed drive, Altivar 12, 1.5kW, 2hp, 200 to 240V, 1 phase, with heat sink"
+  },
+  {
+    "category_slug": "bien-tan",
+    "image_url": null,
+    "line": "Altivar ATV310",
+    "sku": "ATV310HU75N4E",
+    "source_url": "https://www.se.com/vn/vi/product/ATV310HU75N4E/",
+    "specs_note": "Heavy duty 7.5kW/10hp, normal duty 11kW/15hp, 380-460V AC, IP20, without EMC, for three-phase asynchronous motors (trang VN).",
+    "title_source": "Variable speed drive, Altivar 310, heavy duty, 7.5kW, 10hp, normal duty, 11kW, 15hp, 380 to 460V, without EMC"
+  },
+  {
+    "category_slug": "bien-tan",
+    "image_url": null,
+    "line": "Altivar Machine ATV320",
+    "sku": "ATV320U07M2C",
+    "source_url": "https://www.se.com/vn/vi/product/ATV320U07M2C/",
+    "specs_note": "0.75kW/1hp, 200-240V AC, 1 phase, compact; can feed three-phase synchronous and asynchronous motors (trang VN).",
+    "title_source": "variable speed drive, Altivar Machine ATV320, 0.75kW, 200 to 240V, 1 phase, compact"
+  },
+  {
+    "category_slug": "bien-tan",
+    "image_url": null,
+    "line": "Altivar Machine ATV320",
+    "sku": "ATV320U15M2C",
+    "source_url": "https://www.se.com/vn/vi/product/ATV320U15M2C/",
+    "specs_note": "1.5kW/2hp, 200-240V AC, 1 phase, compact; can feed three-phase synchronous and asynchronous motors (trang VN).",
+    "title_source": "variable speed drive, Altivar Machine ATV320, 1.5kW, 200 to 240V, 1 phase, compact"
+  },
+  {
+    "category_slug": "bien-tan",
+    "image_url": null,
+    "line": "Altivar Process ATV630",
+    "sku": "ATV630U07M3",
+    "source_url": "https://www.se.com/vn/vi/product/ATV630U07M3/",
+    "specs_note": "0.75kW/1hp (slight overload), 200-240V AC, IP21/UL type 1, 3 built-in RJ45 ports: 1 Ethernet, 2 serial (trang VN).",
+    "title_source": "variable speed drive ATV630 - 0.75kW/1HP - 200...240V - IP21/UL type 1"
+  },
+  {
+    "category_slug": "khoi-dong-mem",
+    "image_url": null,
+    "line": "Altistart ATS22",
+    "sku": "ATS22D47Q",
+    "source_url": "https://www.se.com/vn/vi/product/ATS22D47Q/",
+    "specs_note": "47A, 230-440V, rated power up to 22kW (400-440V supply line), up to 45kW in motor delta; trang VN ghi sẽ ngừng sản xuất 30/06/2027.",
+    "title_source": "soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 11 to 22kW"
+  },
+  {
+    "category_slug": "khoi-dong-mem",
+    "image_url": null,
+    "line": "Altivar Soft Starter ATS480",
+    "sku": "ATS480D17Y",
+    "source_url": "https://www.se.com/vn/vi/product/ATS480D17Y/",
+    "specs_note": "Thay ATS48D17Y (trang VN ghi ngung san xuat 30/04/2023)",
+    "title_source": "Soft starter, Altistart 480, 17A, 208 to 690V AC, control supply 110 to 230V AC"
+  },
+  {
+    "category_slug": "khoi-dong-mem",
+    "image_url": null,
+    "line": "Altivar Soft Starter ATS480",
+    "sku": "ATS480C14Y",
+    "source_url": "https://www.se.com/vn/vi/product/ATS480C14Y/",
+    "specs_note": "140A normal duty, 208-690V AC, control supply 110-230V AC, motor 37-110kW according to mains voltage (trang VN).",
+    "title_source": "Soft starter, Altistart 480, 140A, 208 to 690V AC, control supply 110 to 230V AC"
+  },
+  {
+    "category_slug": "plc-hmi",
+    "image_url": null,
+    "line": "Modicon M221",
+    "sku": "TM221CE24R",
+    "source_url": "https://www.se.com/vn/vi/product/TM221CE24R/",
+    "specs_note": "24 IO: 14 discrete inputs, 10 relay Ethernet outputs, supply 100-240V AC, output current 2A (trang VN).",
+    "title_source": "logic controller, Modicon M221, 24 IO, relay, Ethernet"
+  },
+  {
+    "category_slug": "plc-hmi",
+    "image_url": null,
+    "line": "Modicon M241",
+    "sku": "TM241CE24T",
+    "source_url": "https://www.se.com/vn/vi/product/TM241CE24T/",
+    "specs_note": "24 IO: 14 discrete/8 fast inputs, 10 transistor/4 fast outputs, Ethernet PNP, supply/output 24V DC (trang VN).",
+    "title_source": "logic controller, Modicon M241, 24 IO, transistor, PNP, Ethernet"
+  },
+  {
+    "category_slug": "plc-hmi",
+    "image_url": null,
+    "line": "Modicon M340",
+    "sku": "BMXP342020",
+    "source_url": "https://www.se.com/vn/vi/product/BMXP342020/",
+    "specs_note": "Processor M340, max 1024 discrete + 256 analog IO, 4 racks maximum, memory 4096KB, Modbus/Ethernet (trang VN).",
+    "title_source": "processor, Modicon M340, max 1024 discrete, 256 analog IO, Modbus, Ethernet"
+  },
+  {
+    "category_slug": "plc-hmi",
+    "image_url": null,
+    "line": "Harmony STO",
+    "sku": "HMISTO715",
+    "source_url": "https://www.se.com/vn/vi/product/HMISTO715/",
+    "specs_note": "4.3 inch colour TFT 480x272, 12-24V DC, 26MB EPROM, USB host + mini-B, RS232C/RS485 (trang VN).",
+    "title_source": "touch panel screen, Harmony STO & STU, 4.3inch wide, RS 232/485 RJ45"
+  },
+  {
+    "category_slug": "plc-hmi",
+    "image_url": null,
+    "line": "Harmony GTO",
+    "sku": "HMIGTO5310",
+    "source_url": "https://www.se.com/vn/vi/product/HMIGTO5310/",
+    "specs_note": "10.4 inch colour TFT VGA 640x480, 24V DC, 96MB EPROM, IP65 per description, SD slot, USB, RS232C/RS485, Ethernet TCP/IP (trang VN).",
+    "title_source": "advanced touchscreen panel, Harmony GTO, 640 x 480pixels VGA, 10.4inch TFT, 96MB"
+  },
+  {
+    "category_slug": "nguon-ats",
+    "image_url": null,
+    "line": "Phaseo / Modicon ABL8",
+    "sku": "ABL8RPS24050",
+    "source_url": "https://www.se.com/vn/vi/product/ABL8RPS24050/",
+    "specs_note": "Regulated switch mode, input 100-500V AC 1/2 phase, output 24V DC 5A, 120W, power reserve 150% (trang VN).",
+    "title_source": "Regulated switch power supply, modicon power supply, 1 or 2 phase, 100 to 500V, 24V, 5A"
+  }
+]

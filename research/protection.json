@@ -1,0 +1,200 @@
+[
+  {
+    "category_slug": "mcb",
+    "image_url": "",
+    "line": "Acti9 iC60",
+    "sku": "A9F74120",
+    "source_url": "https://www.se.com/vn/vi/product/A9F74120/",
+    "specs_note": "MCB 1P 20A đường cong C; mô tả trang: 6000A tại 230VAC theo IEC/EN 60898-1",
+    "title_source": "iC60N - miniature circuit breaker - 1P - 20A - C curve"
+  },
+  {
+    "category_slug": "mcb",
+    "image_url": "",
+    "line": "Acti9 iC60",
+    "sku": "A9F74216",
+    "source_url": "https://www.se.com/vn/vi/product/A9F74216/",
+    "specs_note": "MCB 2P 16A đường cong C; mô tả trang: 6000A tại 400VAC theo IEC/EN 60898-1",
+    "title_source": "iC60N - miniature circuit breaker - 2P - 16A - C curve"
+  },
+  {
+    "category_slug": "mcb",
+    "image_url": "",
+    "line": "Acti9 iC60",
+    "sku": "A9F74332",
+    "source_url": "https://www.se.com/vn/vi/product/A9F74332/",
+    "specs_note": "MCB 3P 32A đường cong C; mô tả trang: 6000A tại 400VAC theo IEC/EN 60898-1",
+    "title_source": "iC60N - miniature circuit breaker - 3P - 32A - C curve"
+  },
+  {
+    "category_slug": "mcb",
+    "image_url": "",
+    "line": "Easy9",
+    "sku": "EZ9F34116",
+    "source_url": "https://www.se.com/vn/vi/product/EZ9F34116/",
+    "specs_note": "MCB 1P 16A đường cong C, 4500A, 230V theo tiêu đề trang",
+    "title_source": "Easy9 miniature circuit breaker- 1P - 16 A - C curve - 4500 A - 230 V"
+  },
+  {
+    "category_slug": "mcb",
+    "image_url": "",
+    "line": "Easy9",
+    "sku": "EZ9F34220",
+    "source_url": "https://www.se.com/vn/vi/product/EZ9F34220/",
+    "specs_note": "MCB 2P 20A đường cong C, 4500A, 230V theo tiêu đề trang",
+    "title_source": "Easy9 miniature circuit breaker- 2P - 20 A - C curve - 4500 A - 230 V"
+  },
+  {
+    "category_slug": "rccb-rcbo",
+    "image_url": "",
+    "line": "Acti9",
+    "sku": "A9R41225",
+    "source_url": "https://www.se.com/vn/vi/product/A9R41225/",
+    "specs_note": "RCCB 2P 25A, độ nhạy rò 30mA, type AC theo tiêu đề trang",
+    "title_source": "Acti 9 iID - RCCB - 2P - 25A - 30mA - type AC"
+  },
+  {
+    "category_slug": "rccb-rcbo",
+    "image_url": "",
+    "line": "Acti9",
+    "sku": "A9R44240",
+    "source_url": "https://www.se.com/vn/vi/product/A9R44240/",
+    "specs_note": "RCCB 2P 40A, độ nhạy rò 300mA, type AC theo tiêu đề trang",
+    "title_source": "Acti 9 iID - RCCB - 2P - 40A - 300mA - type AC"
+  },
+  {
+    "category_slug": "rccb-rcbo",
+    "image_url": "",
+    "line": "Acti9",
+    "sku": "A9D31616",
+    "source_url": "https://www.se.com/vn/vi/product/A9D31616/",
+    "specs_note": "RCBO 1P+N 16A đường cong C, 6000A, rò 30mA, type AC theo tiêu đề trang",
+    "title_source": "Acti 9 iDPN N Vigi - RCBO - 1P+N - 16A - C Curve - 6000A - 30mA - type AC"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "EasyPact EZC",
+    "sku": "EZC100N3060",
+    "source_url": "https://www.se.com/vn/vi/product/EZC100N3060/",
+    "specs_note": "MCCB 3 cực, trip TMD 60A; mô tả trang: Icu 15kA tại 415VAC",
+    "title_source": "circuit breaker,EasyPact EZC100N ,TMD, 60A ,3 poles 3d"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "EasyPact EZC",
+    "sku": "EZC100N3100",
+    "source_url": "https://www.se.com/vn/vi/product/EZC100N3100/",
+    "specs_note": "MCCB 3 cực, trip TMD 100A; mô tả trang: Icu 15kA tại 415VAC",
+    "title_source": "circuit breaker,EasyPact EZC100N ,TMD, 100A ,3 poles 3d"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "EasyPact EZC",
+    "sku": "EZC250N3200",
+    "source_url": "https://www.se.com/vn/vi/product/EZC250N3200/",
+    "specs_note": "MCCB 3 cực, trip TMD 200A; mô tả trang: Icu 25kA tại 415VAC",
+    "title_source": "circuit breaker,EasyPact EZC250N ,TMD, 200A ,3 poles 3d"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "EasyPact EZC",
+    "sku": "EZC250N3250",
+    "source_url": "https://www.se.com/vn/vi/product/EZC250N3250/",
+    "specs_note": "MCCB 3 cực, trip TMD 250A; mô tả trang: Icu 25kA tại 415VAC",
+    "title_source": "circuit breaker,EasyPact EZC250N ,TMD, 250A ,3 poles 3d"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "EasyPact EZC",
+    "sku": "EZC400N3400N",
+    "source_url": "https://www.se.com/vn/vi/product/EZC400N3400N/",
+    "specs_note": "MCCB 3 cực, trip TMD 400A; mô tả trang: Icu 36kA tại 415VAC",
+    "title_source": "circuit breaker,Easypact EZC400N ,TMD, 400A ,3 poles 3d"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "EasyPact CVS",
+    "sku": "LV510305",
+    "source_url": "https://www.se.com/vn/vi/product/LV510305/",
+    "specs_note": "MCCB 3P3d 63A, trip TM-D, 25kA tại 415VAC theo tiêu đề trang",
+    "title_source": "circuit breaker, EasyPact CVS100B, 25kA at 415VAC, 63A, TM-D trip unit, 3P3d"
+  },
+  {
+    "category_slug": "mccb",
+    "image_url": "",
+    "line": "ComPacT NSX",
+    "sku": "C10F3TM100",
+    "source_url": "https://www.se.com/vn/vi/product/C10F3TM100/",
+    "specs_note": "MCCB 3 cực 100A, trip TMD, 36kA/415VAC theo tiêu đề trang",
+    "title_source": "Circuit breaker, ComPacT NSX100F, 36kA/415VAC, 3 poles, TMD trip unit 100A"
+  },
+  {
+    "category_slug": "acb",
+    "image_url": "",
+    "line": "MasterPact MTZ",
+    "sku": "LV847203",
+    "source_url": "https://www.se.com/vn/vi/product/LV847203/",
+    "specs_note": "ACB khung MTZ1 06H2 630A 3P drawout, chưa gồm Micrologic; mô tả trang: Icu 50kA tại 415VAC",
+    "title_source": "Circuit breaker Masterpact MTZ1 06H2, 630 A, 3P drawout, without Micrologic"
+  },
+  {
+    "category_slug": "acb",
+    "image_url": "",
+    "line": "MasterPact MTZ",
+    "sku": "LV847211",
+    "source_url": "https://www.se.com/vn/vi/product/LV847211/",
+    "specs_note": "ACB khung MTZ1 08H2 800A 3P drawout, chưa gồm Micrologic; mô tả trang: Icu 50kA tại 415VAC",
+    "title_source": "Circuit breaker Masterpact MTZ1 08H2, 800 A, 3P drawout, without Micrologic"
+  },
+  {
+    "category_slug": "acb",
+    "image_url": "",
+    "line": "MasterPact MTZ",
+    "sku": "LV848274",
+    "source_url": "https://www.se.com/vn/vi/product/LV848274/circuit-breaker-masterpact-mtz2-16h2-1600-a-3p-drawout-without-micrologic/",
+    "specs_note": "ACB khung MTZ2 16H2 1600A 3P drawout, chưa gồm Micrologic; mô tả trang: Icu 100kA tại 415VAC",
+    "title_source": "Circuit breaker Masterpact MTZ2 16H2, 1600 A, 3P drawout, without Micrologic"
+  },
+  {
+    "category_slug": "ats-tu-dien",
+    "image_url": "",
+    "line": "TransferPacT",
+    "sku": "TA10D2L1003TPE",
+    "source_url": "https://www.se.com/vn/vi/product/TA10D2L1003TPE/active-automatic-transfer-switch-transferpact-active-automatic-100a-2p-lcd-frame-100a",
+    "specs_note": "ATS 100A 2P LCD khung 100A; mô tả trang: Ue 220VAC 50/60Hz",
+    "title_source": "active automatic transfer switch, TransferPacT Active automatic, 100A, 2P, LCD, frame 100A"
+  },
+  {
+    "category_slug": "ats-tu-dien",
+    "image_url": "",
+    "line": "TransferPacT",
+    "sku": "TA10D4L1004TPE",
+    "source_url": "https://www.se.com/vn/vi/product/TA10D4L1004TPE/",
+    "specs_note": "ATS 100A 4P LCD khung 100A; mô tả trang: Ue 400VAC 50/60Hz",
+    "title_source": "active automatic transfer switch, TransferPacT Active automatic, 100A, 4P, LCD, frame 100A"
+  },
+  {
+    "sku": "C25F3TM250",
+    "title_source": "Circuit breaker, ComPacT NSX250F, 36kA/415VAC, 3 poles, TMD trip unit 250A",
+    "category_slug": "mccb",
+    "line": "ComPacT NSX",
+    "source_url": "https://www.se.com/vn/vi/product/C25F3TM250/",
+    "image_url": "",
+    "specs_note": "Thay LV847211/LV848274 chua co anh kiem"
+  },
+  {
+    "sku": "LV510335",
+    "title_source": "circuit breaker, EasyPact CVS100F, 36kA at 415VAC, 63A, TM-D trip unit, 3P3d",
+    "category_slug": "mccb",
+    "line": "EasyPact CVS",
+    "source_url": "https://www.se.com/vn/vi/product/LV510335/",
+    "image_url": "",
+    "specs_note": "Thay LV847211/LV848274 chua co anh kiem"
+  }
+]
