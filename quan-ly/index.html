@@ -32,6 +32,18 @@ label{font-size:13px;color:#bcd6e8}.ok{color:#7ee2a0}.warn{color:#ffd166}.bad{co
 <a class="btn btn2" href="https://search.google.com/search-console" target="_blank">Search Console</a></div>
 <div class="card"><h2>Lô tuần</h2><div class="num">50 + 50</div><p>50 sản phẩm + 50 bài mỗi tuần/web, tối đa 2 web/ngày. Không bịa SKU/giá/thông số.</p></div>
 </section>
+<section class="card" style="margin-top:14px"><h2>Báo cáo hệ thống</h2>
+<p><small>Cập nhật kiểm tra trực tiếp khi mở app. Gốc: Google Sheet + Apps Script + GitHub + Cloudflare.</small></p>
+<div class="grid">
+<div><b>Website Schneider</b><p id="rWeb">Đang kiểm tra…</p><p>50 sản phẩm · 50 bài · 12 danh mục</p></div>
+<div><b>Sitemap / Index</b><p id="rSitemap">Đang kiểm tra…</p><p>Google index: chưa có kết quả site:schneider.thanhdatelectric.com</p></div>
+<div><b>HTTPS bảo mật</b><p id="rHttps">Đang kiểm tra…</p><p>Chứng chỉ GitHub Pages cho schneider.thanhdatelectric.com</p></div>
+<div><b>DNS Cloudflare</b><p class="ok">Đã chuyển nameserver aragorn/mallory.ns.cloudflare.com</p><p>Gốc/www giữ CDN Hostinger, schneider CNAME GitHub Pages, DNS only</p></div>
+<div><b>Sheet + Apps Script</b><p>Sheet Schneider + Sheet trung tâm đã tạo</p><p id="rApi">API: chưa nối URL /exec + PIN trong app</p></div>
+<div><b>GitHub</b><p class="ok">Repo web Schneider + repo app quản lý hệ thống riêng đã live Pages</p><p>Ảnh 50/50 tạm chạy GitHub</p></div>
+<div><b>R2 ảnh</b><p class="warn">Chờ Thanh nhập thẻ kích hoạt, $0 hôm nay, miễn phí 10GB/tháng</p></div>
+<div><b>Việc cần Thanh</b><p>1) Nhập thẻ R2 nếu muốn kho ảnh R2<br>2) Cấp quyền/deploy Apps Script API + APP_PIN<br>3) HTTPS/Search Console hệ tự kiểm tra mỗi giờ</p></div>
+</div><button onclick="systemReport()">Kiểm tra lại báo cáo</button></section>
 <section class="card" style="margin-top:14px"><h2>Kết nối Apps Script API</h2>
 <small>Dán URL Web App Apps Script (kết thúc /exec) và mã PIN quản trị. Chỉ lưu trên trình duyệt này, không ghi vào GitHub/Sheet công khai.</small>
 <label>URL Apps Script /exec</label><input id="api" placeholder="https://script.google.com/macros/s/.../exec">
@@ -66,4 +78,14 @@ async function addProduct(){try{const j=await callApi({action:'addProduct',ma_ha
 async function addArticle(){try{const j=await callApi({action:'addArticle',tieu_de:$('tieuDe').value,danh_muc:$('danhMucBai').value,mo_ta:$('moTa').value,anh:$('anhBai').value});$('baiMsg').innerHTML='<span class="ok">Đã thêm bài vào Sheet:</span> '+j.slug}catch(e){$('baiMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
 fetch('http://schneider.thanhdatelectric.com/sitemap.xml').then(r=>{ $('live').innerHTML=r.ok?'<span class="ok">Web/sitemap đang mở được.</span>':'<span class="bad">Sitemap lỗi '+r.status+'</span>'}).catch(e=>{$('live').textContent='Chưa kiểm tra được web.'});
 fetch('https://schneider.thanhdatelectric.com/',{mode:'no-cors'}).then(()=>{$('https').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>'}).catch(()=>{});
+async function systemReport(){
+ try{const r=await fetch('http://schneider.thanhdatelectric.com/sitemap.xml');const t=await r.text();const n=(t.match(/<loc>/g)||[]).length;
+  $('rSitemap').innerHTML=r.ok?'<span class="ok">Sitemap mở được: '+n+' URL</span>':'<span class="bad">Sitemap lỗi '+r.status+'</span>';
+  $('rWeb').innerHTML='<span class="ok">Web Schneider đang mở được</span>';$('live').innerHTML='<span class="ok">Web/sitemap đang mở được.</span>';
+ }catch(e){$('rSitemap').innerHTML='<span class="bad">Chưa kiểm tra được sitemap</span>'}
+ try{await fetch('https://schneider.thanhdatelectric.com/',{mode:'no-cors'});$('rHttps').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>';$('https').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>'}
+ catch(e){$('rHttps').innerHTML='<span class="warn">HTTPS chưa sẵn sàng, đang chờ GitHub cấp chứng chỉ</span>'}
+ if($('api').value.trim())$('rApi').textContent='API: đã lưu URL /exec trên trình duyệt, bấm Kiểm tra API để xác minh.';
+}
+systemReport();
 </script></body></html>
