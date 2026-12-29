@@ -134,3 +134,53 @@ function xuatSitemap() {
   SpreadsheetApp.getUi().alert('Sitemap có ' + (xml.match(/<url>/g) || []).length +
     ' URL. Bấm "Đẩy web lên GitHub" để đưa sitemap.xml lên repo.');
 }
+
+function slugify_(s) {
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+function jsonOut_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet(e) {
+  return jsonOut_({ ok: true, app: 'WEB_SCHNEIDER_THANHDATELECTRIC_APP', message: 'API san sang, dung POST kem PIN.' });
+}
+
+function doPost(e) {
+  try {
+    var body = JSON.parse(e.postData.contents || '{}');
+    var pin = PropertiesService.getScriptProperties().getProperty('APP_PIN');
+    if (!pin) return jsonOut_({ ok: false, error: 'Chua dat APP_PIN trong Script Properties.' });
+    if (String(body.pin || '') !== String(pin)) return jsonOut_({ ok: false, error: 'Sai ma PIN.' });
+    var ss = SpreadsheetApp.getActive();
+    if (body.action === 'status') {
+      return jsonOut_({ ok: true, san_pham: docBang_('SAN_PHAM').length,
+        bai_viet: docBang_('BAI_VIET').length, danh_muc: docBang_('DANH_MUC').length });
+    }
+    if (body.action === 'addProduct') {
+      if (!body.ma_hang || !body.ten || !body.anh) return jsonOut_({ ok: false, error: 'Thieu ma hang, ten hoac link anh.' });
+      var maTdl = 'TDL-SE-' + String(body.ma_hang).trim().toUpperCase();
+      var slug = slugify_(body.ten);
+      ss.getSheetByName('SAN_PHAM').appendRow([maTdl, body.ma_hang, body.ten, body.danh_muc || '', '',
+        body.gia || '', '', '', body.anh, '', body.ten, '', 'https://www.se.com/vn/vi/product/' + body.ma_hang + '/',
+        'Nhap', '', slug, '', '', '']);
+      ghiLog_('App them san pham', 'OK', maTdl);
+      return jsonOut_({ ok: true, ma_tdl: maTdl, slug: slug });
+    }
+    if (body.action === 'addArticle') {
+      if (!body.tieu_de) return jsonOut_({ ok: false, error: 'Thieu tieu de bai.' });
+      var slugBai = slugify_(body.tieu_de);
+      ss.getSheetByName('BAI_VIET').appendRow([slugBai, body.tieu_de, body.danh_muc || '', body.mo_ta || '',
+        '', body.anh || '', body.tieu_de, '', 'Nhap', '', '', '', '']);
+      ghiLog_('App them bai viet', 'OK', slugBai);
+      return jsonOut_({ ok: true, slug: slugBai });
+    }
+    return jsonOut_({ ok: false, error: 'Action khong hop le.' });
+  } catch (err) {
+    return jsonOut_({ ok: false, error: String(err && err.message || err) });
+  }
+}
