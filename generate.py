@@ -49,9 +49,9 @@ h1{font-size:30px;line-height:1.3;color:#0a2a4a}h2{color:#0a2a4a;margin-top:28px
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
 .cat-card{border:1px solid #dfe6ec;border-left:5px solid #009639;border-radius:8px;padding:14px;background:#fbfdfc}
 .cat-card h3{margin:0 0 6px;font-size:17px}.cat-card p{margin:0;font-size:14px;color:#445}
-.product{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:20px 0}
-.product .pimg{border:1px solid #dfe6ec;border-radius:10px;background:#f7f9fa;text-align:center;padding:16px}
-.product .pimg img{max-width:100%;max-height:460px;object-fit:contain}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:20px 0;align-items:start}
+.product .pimg{border:1px solid #dfe6ec;border-radius:10px;background:#fff;text-align:center;padding:12px;height:fit-content}
+.product .pimg img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;margin:0 auto}
 table.spec{width:100%;border-collapse:collapse;margin:14px 0}table.spec th,table.spec td{border:1px solid #dfe6ec;padding:9px 12px;text-align:left;vertical-align:top}
 table.spec th{background:#eef6f0;width:34%}
 .faq details{border:1px solid #dfe6ec;border-radius:8px;padding:12px 16px;margin:10px 0;background:#fbfdfc}

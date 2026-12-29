@@ -29,7 +29,7 @@ function docBang_(tenTab) {
 
 function docConfig_() {
   var cfg = {};
-  docBang_('CONFIG').forEach(function (r) { cfg[r.khoa] = r.gia_tri; });
+  docBang_('CONFIG').forEach(function (r) { cfg[r.Khoa] = r.Gia_tri; });
   return cfg;
 }
 
@@ -65,7 +65,7 @@ function kiemTraDuLieu() {
 }
 
 function dayFileGitHub_(cfg, token, path, noiDung) {
-  var url = 'https://api.github.com/repos/' + cfg.GITHUB_OWNER + '/' + cfg.GITHUB_REPO +
+  var url = 'https://api.github.com/repos/' + cfg.GITHUB_OWNER + '/' + (cfg.GITHUB_REPO_NAME || cfg.GITHUB_REPO) +
             '/contents/' + path;
   var headers = { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' };
   var sha = null;
