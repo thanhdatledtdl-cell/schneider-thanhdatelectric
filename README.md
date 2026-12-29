@@ -10,7 +10,7 @@ trên tài khoản thanhdatledtdl@gmail.com.
   `sitemap.xml`, `robots.txt`, `CNAME`, `404.html`.
 - `data/san_pham.csv`, `data/bai_viet.csv`, `data/danh_muc.csv`, `data/kho_anh.csv`
   — dữ liệu import vào Sheet (tab SAN_PHAM/BAI_VIET/DANH_MUC/Kho_Anh).
-- `images/` — ảnh WebP 900x900 dưới 200KB, đã nướng dải Thành Đạt Electric + 0986474671.
+- `images/` — ảnh WebP 900x900 dưới 200KB, đã nướng dải Thành Đạt Electric + 0919931213.
 - `research/*.json` — SKU đã mở kiểm chứng trên https://www.se.com/vn/vi/product/<SKU>/
   kèm URL nguồn; `research/image-manifest.csv` — nguồn và trạng thái kiểm từng ảnh.
 - `apps-script/Code.gs` — menu đẩy tay trong Sheet (Kiểm tra dữ liệu / Đẩy web

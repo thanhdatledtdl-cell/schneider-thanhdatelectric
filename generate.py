@@ -9,7 +9,7 @@ import csv, json, os, html, shutil, datetime
 BASE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://schneider.thanhdatelectric.com"
 BRAND = "Thành Đạt Electric"
-HOTLINE = "0986474671"
+HOTLINE = "0919931213"
 
 CATEGORIES = [
     ("mcb", "MCB Schneider Acti9, Easy9", "Aptomat tép MCB Schneider Acti9 iC60 và Easy9 bảo vệ quá tải, ngắn mạch cho tủ điện công nghiệp và dân dụng."),
@@ -129,7 +129,7 @@ def layout(title, meta, canonical, h1, main, og_image="", schemas=None, breadcru
 <section class="cat-nav"><div class="wrap"><h2>Danh mục thiết bị điện Schneider</h2><ul>{cat_links}</ul></div></section>
 <footer class="site"><div class="wrap footer-grid">
 <div><h3>Thành Đạt Electric</h3><p>Thiết bị điện công nghiệp Schneider Electric: MCB, MCCB, ACB, contactor TeSys, biến tần Altivar, PLC Modicon. Tư vấn theo mã hãng, báo giá theo số lượng.</p></div>
-<div><h3>Liên hệ</h3><p>Hotline/Zalo: <a href="tel:{HOTLINE}">{HOTLINE}</a></p><p>Website: schneider.thanhdatelectric.com</p><p>Khu vực phục vụ: Hà Đông, Hà Nội và giao hàng toàn quốc.</p></div>
+<div><h3>Liên hệ</h3><p>Hotline/Zalo chính: <a href="tel:{HOTLINE}">{HOTLINE}</a> · Số phụ: <a href="tel:0986474671">0986474671</a></p><p>Website: schneider.thanhdatelectric.com</p><p>Khu vực phục vụ: Hà Đông, Hà Nội và giao hàng toàn quốc.</p></div>
 <div><h3>Danh mục chính</h3><ul>{cat_links}</ul></div>
 </div></footer>
 </body></html>"""
@@ -170,13 +170,13 @@ def main():
 <h2>Bài viết kỹ thuật điện công nghiệp</h2><div class="grid">{''.join(article_card(a) for a in articles[:8])}</div>"""
     urls.append(write_page("index.html", layout(
         "Thiết bị điện công nghiệp Schneider | Thành Đạt Electric",
-        "Thiết bị điện Schneider Electric chính hãng theo mã: MCB, MCCB, ACB, contactor TeSys, biến tần Altivar, PLC Modicon. Hotline 0986474671.",
+        "Thiết bị điện Schneider Electric chính hãng theo mã: MCB, MCCB, ACB, contactor TeSys, biến tần Altivar, PLC Modicon. Hotline 0919931213.",
         SITE + "/", "", main_home)))
 
     # Listing sản phẩm
     urls.append(write_page("san-pham/index.html", layout(
         "Sản phẩm thiết bị điện Schneider | Thành Đạt Electric",
-        "Danh sách thiết bị điện công nghiệp Schneider Electric theo mã hãng, giá liên hệ báo giá, hotline 0986474671.",
+        "Danh sách thiết bị điện công nghiệp Schneider Electric theo mã hãng, giá liên hệ báo giá, hotline 0919931213.",
         SITE + "/san-pham/", "",
         f"<h1>Sản phẩm thiết bị điện Schneider</h1><p>Thiết bị điện công nghiệp Schneider Electric theo mã hãng, mới nhất lên đầu. Giá trống là liên hệ báo giá theo số lượng.</p><div class=\"grid\">{''.join(card(p) for p in products)}</div>",
         breadcrumb=[("Trang chủ","/"),("Sản phẩm","")])))
@@ -184,9 +184,9 @@ def main():
     # Danh mục
     for slug, name, desc in CATEGORIES:
         items = [p for p in products if p["Danh_muc"] == slug]
-        grid = "".join(card(p) for p in items) or "<p>Danh mục đang cập nhật sản phẩm. Liên hệ 0986474671 để được tư vấn mã phù hợp.</p>"
+        grid = "".join(card(p) for p in items) or "<p>Danh mục đang cập nhật sản phẩm. Liên hệ 0919931213 để được tư vấn mã phù hợp.</p>"
         urls.append(write_page(f"danh-muc/{slug}/index.html", layout(
-            f"{name} | Thành Đạt Electric", desc + " Hotline 0986474671.",
+            f"{name} | Thành Đạt Electric", desc + " Hotline 0919931213.",
             f"{SITE}/danh-muc/{slug}/", "",
             f"<h1>{esc(name)}</h1><p>{esc(desc)}</p><div class=\"grid\">{grid}</div>",
             breadcrumb=[("Trang chủ","/"),("Sản phẩm","/san-pham/"),(name,"")])))
@@ -258,7 +258,7 @@ def main():
     # Liên hệ + 404
     urls.append(write_page("lien-he/index.html", layout(
         "Liên hệ Thành Đạt Electric | Thiết bị điện Schneider",
-        "Liên hệ Thành Đạt Electric tư vấn thiết bị điện Schneider theo mã hãng, hotline/Zalo 0986474671, Hà Đông, Hà Nội, giao toàn quốc.",
+        "Liên hệ Thành Đạt Electric tư vấn thiết bị điện Schneider theo mã hãng, hotline/Zalo 0919931213, Hà Đông, Hà Nội, giao toàn quốc.",
         SITE + "/lien-he/", "",
         f"""<h1>Liên hệ Thành Đạt Electric</h1>
 <p>Thành Đạt Electric tư vấn và báo giá thiết bị điện công nghiệp Schneider Electric theo mã hãng. Khách gửi mã sản phẩm, số lượng và yêu cầu phụ kiện qua Zalo hoặc gọi hotline <a href="tel:{HOTLINE}">{HOTLINE}</a>.</p>
@@ -268,9 +268,9 @@ def main():
         breadcrumb=[("Trang chủ","/"),("Liên hệ","")])))
 
     write_page("404.html", layout("Không tìm thấy trang | Thành Đạt Electric",
-        "Trang không tồn tại. Xem sản phẩm thiết bị điện Schneider hoặc gọi 0986474671.",
+        "Trang không tồn tại. Xem sản phẩm thiết bị điện Schneider hoặc gọi 0919931213.",
         SITE + "/404.html", "",
-        '<h1>Không tìm thấy trang</h1><p>Trang bạn tìm không tồn tại hoặc đã chuyển địa chỉ. <a href="/san-pham/">Xem sản phẩm Schneider</a> hoặc gọi 0986474671.</p>',
+        '<h1>Không tìm thấy trang</h1><p>Trang bạn tìm không tồn tại hoặc đã chuyển địa chỉ. <a href="/san-pham/">Xem sản phẩm Schneider</a> hoặc gọi 0919931213.</p>',
         breadcrumb=[("Trang chủ","/"),("404","")]))
 
     # Sitemap / robots / CNAME

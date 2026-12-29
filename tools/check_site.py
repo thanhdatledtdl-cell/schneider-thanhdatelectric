@@ -29,7 +29,7 @@ def main():
             src = re.search(r'src="(/images/[^"]+)"', tag)
             if src and not os.path.exists(os.path.join(BASE, src.group(1).lstrip("/"))):
                 errors.append(f"{url}: thiếu ảnh {src.group(1)}")
-        if "0986474671" not in html_text: errors.append(f"{url}: thiếu hotline")
+        if "0919931213" not in html_text: errors.append(f"{url}: thiếu hotline")
         if html_text.count('class="cta-set"') != 1: errors.append(f"{url}: bộ CTA != 1")
         for needle in ["Nhắn Zalo", "Gọi ngay", "Chat AI", "</header>", "<style>", "</style>",
                        "@media(max-width:820px)", "object-fit:contain", "-webkit-line-clamp:3"]:

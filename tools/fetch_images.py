@@ -85,7 +85,7 @@ def process(raw, sku, dest):
     except Exception:
         f1 = f2 = ImageFont.load_default()
     d.text((28, 818), "THÀNH ĐẠT ELECTRIC", font=f1, fill=(255, 255, 255))
-    d.text((560, 824), "0986474671", font=f1, fill=(255, 213, 79))
+    d.text((560, 824), "0919931213", font=f1, fill=(255, 213, 79))
     d.text((28, 862), f"Schneider {sku} · schneider.thanhdatelectric.com", font=f2, fill=(190, 215, 235))
     for q in (82, 72, 62, 52):
         buf = io.BytesIO(); canvas.save(buf, "WEBP", quality=q)

@@ -79,7 +79,7 @@ def body(title, focus, cat_slug):
 <h2>Trình tự kiểm tra trước khi đặt hàng</h2>
 <p>Hãy ghi lại mã hãng đầy đủ, không ghi tắt; kiểm tra điện áp và dòng điện ghi trên nhãn thiết bị hoặc datasheet đúng mã; xác nhận phụ kiện đi kèm như tiếp điểm phụ, cuộn cắt, tay quay, mặt nạ tủ có cần đặt riêng hay không. Nếu thay thế thiết bị cũ, chụp rõ nhãn máy và tủ điện hiện trạng gửi kèm để đối chiếu kích thước, cách gá lắp và sơ đồ đấu. Với các hạng mục liên quan an toàn như chống rò, nối đất, chống sét lan truyền, nên để kỹ thuật điện có kinh nghiệm kiểm tra tại hiện trường thay vì tự ý thay đổi ngưỡng bảo vệ.</p>
 <h2>Kết luận</h2>
-<p>Chọn đúng thiết bị Schneider cho {focus} giúp tủ điện vận hành ổn định, bảo vệ đúng khi có sự cố và dễ bảo trì về sau. Thành Đạt Electric tư vấn theo mã hãng, báo giá khi khách gửi đủ mã và số lượng; thông số chi tiết của từng mã vui lòng kiểm tra datasheet chính hãng hoặc liên hệ hotline 0986474671 để được đối chiếu trước khi đặt.</p>"""
+<p>Chọn đúng thiết bị Schneider cho {focus} giúp tủ điện vận hành ổn định, bảo vệ đúng khi có sự cố và dễ bảo trì về sau. Thành Đạt Electric tư vấn theo mã hãng, báo giá khi khách gửi đủ mã và số lượng; thông số chi tiết của từng mã vui lòng kiểm tra datasheet chính hãng hoặc liên hệ hotline 0919931213 để được đối chiếu trước khi đặt.</p>"""
 
 def faq(title, focus):
     return [
@@ -88,7 +88,7 @@ def faq(title, focus):
       {"q": "Có nên chọn thiết bị lớn hơn tải cho dư không?",
        "a": "Không nên dư quá nhiều. Thiết bị bảo vệ chọn lớn hơn tải sẽ giảm hiệu quả bảo vệ quá tải; hãy chọn theo dòng định mức và hướng dẫn của hãng."},
       {"q": "Giá thiết bị Schneider tại Thành Đạt Electric thế nào?",
-       "a": "Giá báo theo đúng mã hãng và số lượng tại thời điểm đặt. Khách gửi mã đầy đủ qua Zalo hoặc gọi 0986474671 để nhận báo giá."},
+       "a": "Giá báo theo đúng mã hãng và số lượng tại thời điểm đặt. Khách gửi mã đầy đủ qua Zalo hoặc gọi 0919931213 để nhận báo giá."},
       {"q": "Thông số chi tiết xem ở đâu để chắc chắn đúng mã?",
        "a": "Xem datasheet chính hãng của Schneider Electric theo đúng mã sản phẩm, hoặc gửi mã cho Thành Đạt Electric đối chiếu giúp trước khi đặt."},
     ]
@@ -100,12 +100,12 @@ def main():
         date = start - datetime.timedelta(days=i)
         rows.append({
             "Slug": slug, "Tieu_de": title, "Danh_muc": cat,
-            "Mo_ta_ngan": f"{title}: nguyên tắc chọn, lỗi thường gặp và trình tự kiểm tra trước khi đặt hàng, tư vấn bởi Thành Đạt Electric, hotline 0986474671.",
+            "Mo_ta_ngan": f"{title}: nguyên tắc chọn, lỗi thường gặp và trình tự kiểm tra trước khi đặt hàng, tư vấn bởi Thành Đạt Electric, hotline 0919931213.",
             "Noi_dung": body(title, focus, cat_slug),
             "Anh_hero": "", "Alt": f"Hình minh họa {title.lower()}",
             "YouTube": "", "Trang_thai": "Dang", "Ngay_dang": date.isoformat(),
             "SEO_title": f"{title} | Thành Đạt Electric",
-            "Meta_description": f"{title}. Hướng dẫn thực tế cho tủ điện công nghiệp, chọn đúng mã Schneider, tránh lỗi thường gặp. Liên hệ 0986474671.",
+            "Meta_description": f"{title}. Hướng dẫn thực tế cho tủ điện công nghiệp, chọn đúng mã Schneider, tránh lỗi thường gặp. Liên hệ 0919931213.",
             "FAQ": json.dumps(faq(title, focus), ensure_ascii=False),
         })
     path = os.path.join(BASE, "data", "bai_viet.csv")

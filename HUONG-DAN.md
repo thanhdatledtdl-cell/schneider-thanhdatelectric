@@ -39,7 +39,7 @@ python3 tools/check_site.py      # quét sitemap local, H1, alt, CTA, link hỏn
 
 ## Quy tắc không đổi
 
-- Hotline duy nhất 0986474671; đúng một bộ CTA Nhắn Zalo / Gọi ngay / Chat AI.
+- Hotline duy nhất 0919931213; đúng một bộ CTA Nhắn Zalo / Gọi ngay / Chat AI.
 - Không bịa SKU, giá, thông số, bảo hành, chứng nhận. Thông số lấy từ trang hãng se.com/vn/vi hoặc datasheet đúng mã.
 - Ảnh chỉ dùng ảnh hãng đã kiểm từng link, không logo/watermark shop khác; nướng dải thương hiệu Thành Đạt Electric trước khi đăng.
 - Repo workflow quá 40 ngày chưa commit thì commit giữ nhịp trước mốc 60 ngày.

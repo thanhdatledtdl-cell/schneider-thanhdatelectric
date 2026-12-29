@@ -82,7 +82,7 @@ def main():
                  f"Lưu ý: kiểm tra datasheet chính hãng đúng mã {p['sku']} trước khi lắp đặt")
         faq = [
             {"q": f"{p['sku']} giá bao nhiêu tại Thành Đạt Electric?",
-             "a": f"Giá {p['sku']} báo theo số lượng và thời điểm đặt. Gửi mã {p['sku']} qua Zalo hoặc gọi 0986474671 để nhận báo giá."},
+             "a": f"Giá {p['sku']} báo theo số lượng và thời điểm đặt. Gửi mã {p['sku']} qua Zalo hoặc gọi 0919931213 để nhận báo giá."},
             {"q": f"Chọn {p['sku']} cần kiểm tra thông tin gì?",
              "a": "Kiểm tra dòng tải, điện áp, số cực hoặc điện áp điều khiển và phụ kiện đi kèm theo datasheet chính hãng đúng mã trước khi đặt."},
             {"q": f"{p['sku']} có phải hàng Schneider chính hãng không?",
@@ -93,13 +93,13 @@ def main():
         rows.append({
             "Ma_TDL": f"TDL-SE-{p['sku']}", "Ma_hang": p["sku"], "Ten_san_pham": name,
             "Danh_muc": cat, "Dong_san_pham": p["line"], "Gia": "",
-            "Mo_ta_ngan": f"{name} - {title_vi}. Thiết bị điện công nghiệp Schneider Electric chính hãng theo mã hãng, tư vấn và báo giá tại Thành Đạt Electric, hotline 0986474671.",
+            "Mo_ta_ngan": f"{name} - {title_vi}. Thiết bị điện công nghiệp Schneider Electric chính hãng theo mã hãng, tư vấn và báo giá tại Thành Đạt Electric, hotline 0919931213.",
             "Thong_so": specs, "Anh_chinh": m["File_local"], "Anh_phu": "",
             "Alt": f"{name} chính hãng Schneider Electric",
             "YouTube": "", "URL_nguon": p["source_url"], "Trang_thai": "Dang",
             "Ngay_dang": date, "Slug": slug,
             "SEO_title": f"{name} | Thành Đạt Electric",
-            "Meta_description": f"{name}: {title_vi}. Giá liên hệ báo giá theo số lượng, hotline/Zalo 0986474671, giao toàn quốc.",
+            "Meta_description": f"{name}: {title_vi}. Giá liên hệ báo giá theo số lượng, hotline/Zalo 0919931213, giao toàn quốc.",
             "FAQ": json.dumps(faq, ensure_ascii=False),
         })
         kho.append({
