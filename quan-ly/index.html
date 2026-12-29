@@ -1,91 +1,46 @@
-<!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Quản lý web tĩnh Thành Đạt Electric</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản lý website tĩnh Thành Đạt Electric</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;background:#071827;color:#eef6fb}
-header{padding:22px max(18px,calc((100vw - 1180px)/2));background:#0a2a4a;border-bottom:3px solid #159947}h1{margin:0;font-size:26px}.sub{color:#bcd6e8;margin-top:6px}
-main{max-width:1180px;margin:auto;padding:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.card{background:#0d2b45;border:1px solid #1d4b73;border-radius:14px;padding:16px}.card h2{margin:0 0 8px;font-size:19px}.num{font-size:34px;font-weight:800;color:#7ee2a0}
-a{color:#8fd3ff}button,.btn{display:inline-block;background:#159947;color:#fff;border:0;border-radius:9px;padding:11px 14px;font-weight:700;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0}
-.btn2{background:#14507e}input,select,textarea{width:100%;padding:11px;border-radius:9px;border:1px solid #2b628f;background:#071827;color:#fff;margin:5px 0 12px}
-label{font-size:13px;color:#bcd6e8}.ok{color:#7ee2a0}.warn{color:#ffd166}.bad{color:#ff8a8a}small{color:#bcd6e8;line-height:1.5}
-@media(max-width:640px){h1{font-size:22px}main{padding:12px}}
+<style>*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',Arial,sans-serif;background:#071827;color:#eef6ff}
+header{padding:24px max(18px,calc((100vw - 1180px)/2));background:#0a2a4a;border-bottom:3px solid #009639}
+h1{margin:0 0 6px;font-size:28px}header p{margin:0;color:#c7d8e8}.wrap{max-width:1180px;margin:0 auto;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#0d2f4d;border:1px solid #1d4b73;border-radius:14px;padding:18px}
+.card h2{margin:0 0 8px;font-size:22px}.num{font-size:34px;font-weight:800;color:#62e39a}.warn{color:#ffd166}.ok{color:#62e39a}
+.btn{display:inline-block;background:#009639;color:#fff;font-weight:700;padding:9px 13px;border-radius:8px;text-decoration:none;margin:4px 4px 0 0}
+.alt{background:#17517f}.small{color:#c7d8e8;font-size:14px}section{margin-top:16px}
+input{width:100%;padding:11px;border-radius:8px;border:1px solid #1d4b73;background:#071827;color:#fff;margin:6px 0 12px}
+button{background:#009639;color:#fff;border:0;font-weight:700;padding:10px 14px;border-radius:8px;cursor:pointer}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.grid{grid-template-columns:1fr}h1{font-size:23px}}
 </style></head><body>
-<header><h1>Quản lý web tĩnh Thành Đạt Electric</h1><div class="sub">Gốc dữ liệu: Google Sheet + Apps Script + GitHub Pages. App này chỉ là mặt tiền điều khiển.</div></header>
-<main>
-<section class="grid">
-<div class="card"><h2>Schneider</h2><div class="num" id="sp">50 SP</div><p>50 bài · 12 danh mục · sitemap 116 URL</p><p id="live">Đang kiểm tra web…</p>
-<a class="btn" href="http://schneider.thanhdatelectric.com/" target="_blank">Mở web</a>
-<a class="btn btn2" href="https://docs.google.com/spreadsheets/d/1s9UrLdzewLFXVJLqAhvutrQ0zmXy6Avp35d7wCSOVjk/edit" target="_blank">Sheet Schneider</a>
-<a class="btn btn2" href="https://github.com/thanhdatledtdl-cell/schneider-thanhdatelectric" target="_blank">GitHub</a></div>
-<div class="card"><h2>Sheet trung tâm</h2><p>Quản lý danh sách web thương hiệu thiết bị điện. LS/Osram chưa làm, chỉ làm khi Thanh bảo.</p>
-<a class="btn" href="https://docs.google.com/spreadsheets/d/1QvX84xNmf2mPLEDeWbuTUs0Xp_eKx_Xg24OqmArujgc/edit" target="_blank">Mở Sheet trung tâm</a>
-<a class="btn btn2" href="https://dash.cloudflare.com/" target="_blank">Cloudflare DNS/R2</a></div>
-<div class="card"><h2>Trạng thái cần khép</h2><p>HTTPS: <b class="warn" id="https">đang chờ GitHub cấp chứng chỉ</b></p>
-<p>Google index: <b class="warn">chưa index, chờ HTTPS + Search Console</b></p>
-<p>R2 ảnh: <b class="warn">chờ kích hoạt thẻ, ảnh tạm chạy GitHub</b></p>
-<a class="btn btn2" href="https://search.google.com/search-console" target="_blank">Search Console</a></div>
-<div class="card"><h2>Lô tuần</h2><div class="num">50 + 50</div><p>50 sản phẩm + 50 bài mỗi tuần/web, tối đa 2 web/ngày. Không bịa SKU/giá/thông số.</p></div>
-</section>
-<div class="card"><h2>LS Electric</h2><div class="num">50 SP</div><p>50 bài · 12 danh mục · sitemap 116 URL<br>5 mã chủ lực: MC-50a, ABN103c, SV022iG5A-4, XBM-DN32S, BKN</p><p><a class="btn" href="http://ls.thanhdatelectric.com/">Mở web LS</a> <a class="btn alt" href="https://docs.google.com/spreadsheets/d/1_Ur-6QNp8E6BvbSiAvy28Fq7dtdyCKsKGbrvyBk68uQ/edit">Sheet LS</a> <a class="btn alt" href="https://github.com/thanhdatledtdl-cell/ls-thanhdatelectric">GitHub LS</a></p><p>Chint: hàng chờ sau LS, chint.thanhdatelectric.com</p></div><section class="card" style="margin-top:14px"><h2>Báo cáo hệ thống</h2>
-<p><small>Cập nhật kiểm tra trực tiếp khi mở app. Gốc: Google Sheet + Apps Script + GitHub + Cloudflare.</small></p>
+<header><h1>Quản lý website tĩnh Thành Đạt Electric</h1><p>Gốc dữ liệu: Google Sheet + Apps Script + GitHub Pages + Cloudflare. Số chính 0919931213 · Số phụ 0986474671.</p></header>
+<main class="wrap">
 <div class="grid">
-<div><b>Website Schneider</b><p id="rWeb">Đang kiểm tra…</p><p>50 sản phẩm · 50 bài · 12 danh mục</p></div>
-<div><b>Sitemap / Index</b><p id="rSitemap">Đang kiểm tra…</p><p>Google index: chưa có kết quả site:schneider.thanhdatelectric.com</p></div>
-<div><b>HTTPS bảo mật</b><p id="rHttps">Đang kiểm tra…</p><p>Chứng chỉ GitHub Pages cho schneider.thanhdatelectric.com</p></div>
-<div><b>DNS Cloudflare</b><p class="ok">Đã chuyển nameserver aragorn/mallory.ns.cloudflare.com</p><p>Gốc/www giữ CDN Hostinger, schneider CNAME GitHub Pages, DNS only</p></div>
-<div><b>Sheet + Apps Script</b><p>Sheet Schneider + Sheet trung tâm đã tạo</p><p id="rApi">API: chưa nối URL /exec + PIN trong app</p></div>
-<div><b>GitHub</b><p class="ok">Repo web Schneider + repo app quản lý hệ thống riêng đã live Pages</p><p>Ảnh 50/50 tạm chạy GitHub</p></div>
-<div><b>R2 ảnh</b><p class="warn">Chờ Thanh nhập thẻ kích hoạt, $0 hôm nay, miễn phí 10GB/tháng</p></div>
-<div><b>Việc cần Thanh</b><p>1) Nhập thẻ R2 nếu muốn kho ảnh R2<br>2) Cấp quyền/deploy Apps Script API + APP_PIN<br>3) HTTPS/Search Console hệ tự kiểm tra mỗi giờ</p></div>
-</div><button onclick="systemReport()">Kiểm tra lại báo cáo</button></section>
-<section class="card" style="margin-top:14px"><h2>Kết nối Apps Script API</h2>
-<small>Dán URL Web App Apps Script (kết thúc /exec) và mã PIN quản trị. Chỉ lưu trên trình duyệt này, không ghi vào GitHub/Sheet công khai.</small>
-<label>URL Apps Script /exec</label><input id="api" placeholder="https://script.google.com/macros/s/.../exec">
-<label>Mã PIN</label><input id="pin" type="password" autocomplete="current-password">
-<button onclick="saveCfg()">Lưu kết nối</button><button class="btn2" onclick="checkApi()">Kiểm tra API</button><p id="apiMsg"></p></section>
-<section class="grid" style="margin-top:14px">
-<div class="card"><h2>Thêm sản phẩm vào hàng đợi Sheet</h2>
-<label>Mã hãng Schneider *</label><input id="maHang" placeholder="VD: ATV12H075M2">
-<label>Tên sản phẩm *</label><input id="tenSp" placeholder="Biến tần Schneider Altivar ATV12 ATV12H075M2">
-<label>Danh mục</label><input id="danhMuc" placeholder="Biến tần Altivar Schneider">
-<label>Link ảnh *</label><input id="anh" placeholder="https://...">
-<label>Giá (trống = Liên hệ báo giá)</label><input id="gia">
-<button onclick="addProduct()">Thêm vào Sheet</button><p id="spMsg"></p></div>
-<div class="card"><h2>Thêm bài viết vào hàng đợi Sheet</h2>
-<label>Tiêu đề bài *</label><input id="tieuDe">
-<label>Danh mục</label><input id="danhMucBai">
-<label>Mô tả ngắn</label><textarea id="moTa" rows="4"></textarea>
-<label>Link ảnh hero</label><input id="anhBai" placeholder="https://...">
-<button onclick="addArticle()">Thêm vào Sheet</button><p id="baiMsg"></p></div>
-</section>
-<p><small>Quy trình bền: Sheet là database, Apps Script menu/API đẩy tay, GitHub Pages host web, Cloudflare DNS/R2. Mất app này vẫn vận hành được bằng Sheet + menu Apps Script.</small></p>
-</main>
-<script>
+<div class="card"><h2>Schneider</h2><div class="num">50 SP</div><p>50 bài · 12 danh mục · sitemap 116 URL</p><p id="stSchneider">Đang kiểm tra web…</p><a class="btn" href="http://schneider.thanhdatelectric.com/">Mở web</a><a class="btn alt" href="https://docs.google.com/spreadsheets/d/1s9UrLdzewLFXVJLqAhvutrQ0zmXy6Avp35d7wCSOVjk/edit">Sheet</a><a class="btn alt" href="https://github.com/thanhdatledtdl-cell/schneider-thanhdatelectric">GitHub</a></div>
+<div class="card"><h2>LS Electric</h2><div class="num">50 SP</div><p>50 bài · 5 mã chủ lực MC-50a, ABN103c, SV022iG5A-4, XBM-DN32S, BKN</p><p id="stLS">Đang kiểm tra web…</p><a class="btn" href="http://ls.thanhdatelectric.com/">Mở web</a><a class="btn alt" href="https://docs.google.com/spreadsheets/d/1_Ur-6QNp8E6BvbSiAvy28Fq7dtdyCKsKGbrvyBk68uQ/edit">Sheet</a><a class="btn alt" href="https://github.com/thanhdatledtdl-cell/ls-thanhdatelectric">GitHub</a></div>
+<div class="card"><h2>Chint</h2><div class="num">50 SP</div><p>50 bài · 5 mã chủ lực NXB-63, NM1-250S, NC1-3210, NVF2-5.5, NXBLE-63</p><p id="stChint">Đang kiểm tra web…</p><a class="btn" href="http://chint.thanhdatelectric.com/">Mở web</a><a class="btn alt" href="https://docs.google.com/spreadsheets/d/1Vx6wGdYIykTZj7Bd6Py6B4X5Boja2x6wVRn66Ositr0/edit">Sheet</a><a class="btn alt" href="https://github.com/thanhdatledtdl-cell/chint-thanhdatelectric">GitHub</a></div>
+<div class="card"><h2>Sheet trung tâm</h2><p>Danh sách web thương hiệu thiết bị điện, trạng thái từng web.</p><a class="btn" href="https://docs.google.com/spreadsheets/d/1QvX84xNmf2mPLEDeWbuTUs0Xp_eKx_Xg24OqmArujgc/edit">Mở Sheet trung tâm</a><a class="btn alt" href="https://dash.cloudflare.com/">Cloudflare DNS/R2</a></div>
+<div class="card"><h2>Kho ảnh R2</h2><p>150 ảnh có logo + 150 ảnh gốc không logo: Schneider, LS, Chint.</p><p class="warn">R2 chờ kích hoạt thẻ, ảnh đang chạy GitHub.</p><a class="btn" href="https://docs.google.com/spreadsheets/d/1Hy9lMBru_OnYftGpHUlWC3iGpLLG4rfnR1-G_HkZQ7M/edit">Sheet kho ảnh R2</a></div>
+<div class="card"><h2>Lô tuần</h2><div class="num">50 + 50</div><p>Mỗi web mỗi tuần 50 sản phẩm + 50 bài, bài trọng tâm 2–5 mã chủ lực.</p><p>HTTPS/Search Console: hệ kiểm tra mỗi giờ.</p><a class="btn alt" href="https://search.google.com/search-console">Search Console</a></div>
+</div>
+<section class="card"><h2>Báo cáo hệ thống</h2><div class="grid">
+<div><b>DNS Cloudflare</b><p class="ok">Zone Active, schneider/ls/chint CNAME GitHub DNS only</p></div>
+<div><b>HTTPS</b><p id="rHttps">Đang kiểm tra Schneider, LS, Chint…</p></div>
+<div><b>Google index</b><p class="warn">Chưa index, chờ HTTPS + Search Console</p></div>
+<div><b>Ảnh</b><p>Ảnh sản phẩm thật, dải logo số chính 0919931213</p></div>
+<div><b>R2</b><p class="warn">Chờ Thanh nhập thẻ kích hoạt, $0 hôm nay</p></div>
+<div><b>Việc cần Thanh</b><p>Nhập thẻ R2 · Cấp quyền/deploy Apps Script API</p></div>
+</div><button onclick="checkAll()">Kiểm tra lại</button></section>
+<section class="card"><h2>Kết nối Apps Script API</h2><p class="small">Dán URL Web App Apps Script kết thúc /exec và mã PIN. Chỉ lưu trên trình duyệt này.</p>
+<label>URL Apps Script /exec<input id="api" placeholder="https://script.google.com/macros/s/.../exec"></label>
+<label>Mã PIN<input id="pin" type="password"></label>
+<button onclick="saveApi()">Lưu kết nối</button> <button onclick="testApi()">Kiểm tra API</button><p id="apiMsg"></p></section>
+</main><script>
 const $=id=>document.getElementById(id);
-$('api').value=localStorage.getItem('tdl_api')||'';$('pin').value=localStorage.getItem('tdl_pin')||'';
-function saveCfg(){localStorage.setItem('tdl_api',$('api').value.trim());localStorage.setItem('tdl_pin',$('pin').value);$('apiMsg').textContent='Đã lưu kết nối trên trình duyệt này.'}
-async function callApi(payload){const api=$('api').value.trim();if(!api)throw new Error('Chưa dán URL Apps Script /exec');
- const r=await fetch(api,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...payload,pin:$('pin').value})});
- const j=await r.json();if(!j.ok)throw new Error(j.error||'API lỗi');return j}
-async function checkApi(){try{const j=await callApi({action:'status'});$('apiMsg').innerHTML='<span class="ok">API đạt:</span> '+j.san_pham+' SP, '+j.bai_viet+' bài, '+j.danh_muc+' danh mục.'}catch(e){$('apiMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
-async function addProduct(){try{const j=await callApi({action:'addProduct',ma_hang:$('maHang').value,ten:$('tenSp').value,danh_muc:$('danhMuc').value,anh:$('anh').value,gia:$('gia').value});$('spMsg').innerHTML='<span class="ok">Đã thêm vào Sheet:</span> '+j.ma_tdl}catch(e){$('spMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
-async function addArticle(){try{const j=await callApi({action:'addArticle',tieu_de:$('tieuDe').value,danh_muc:$('danhMucBai').value,mo_ta:$('moTa').value,anh:$('anhBai').value});$('baiMsg').innerHTML='<span class="ok">Đã thêm bài vào Sheet:</span> '+j.slug}catch(e){$('baiMsg').innerHTML='<span class="bad">'+e.message+'</span>'}}
-fetch('http://schneider.thanhdatelectric.com/sitemap.xml').then(r=>{ $('live').innerHTML=r.ok?'<span class="ok">Web/sitemap đang mở được.</span>':'<span class="bad">Sitemap lỗi '+r.status+'</span>'}).catch(e=>{$('live').textContent='Chưa kiểm tra được web.'});
-fetch('https://schneider.thanhdatelectric.com/',{mode:'no-cors'}).then(()=>{$('https').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>'}).catch(()=>{});
-async function systemReport(){
- try{const r=await fetch('http://schneider.thanhdatelectric.com/sitemap.xml');const t=await r.text();const n=(t.match(/<loc>/g)||[]).length;
-  $('rSitemap').innerHTML=r.ok?'<span class="ok">Sitemap mở được: '+n+' URL</span>':'<span class="bad">Sitemap lỗi '+r.status+'</span>';
-  $('rWeb').innerHTML='<span class="ok">Web Schneider đang mở được</span>';$('live').innerHTML='<span class="ok">Web/sitemap đang mở được.</span>';
- }catch(e){$('rSitemap').innerHTML='<span class="bad">Chưa kiểm tra được sitemap</span>'}
- try{await fetch('https://schneider.thanhdatelectric.com/',{mode:'no-cors'});$('rHttps').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>';$('https').innerHTML='<span class="ok">HTTPS Schneider đã mở được</span>'}
- catch(e){$('rHttps').innerHTML='<span class="warn">HTTPS chưa sẵn sàng, đang chờ GitHub cấp chứng chỉ</span>'}
- if($('api').value.trim())$('rApi').textContent='API: đã lưu URL /exec trên trình duyệt, bấm Kiểm tra API để xác minh.';
-}
-systemReport();
+async function checkWeb(id,domain){try{const r=await fetch('http://'+domain+'/sitemap.xml');const t=await r.text();const n=(t.match(/<loc>/g)||[]).length;$(id).innerHTML=r.ok?'<span class="ok">Web mở được · sitemap '+n+' URL</span>':'<span class="warn">Sitemap lỗi '+r.status+'</span>'}catch(e){$(id).innerHTML='<span class="warn">Chưa kiểm tra được web</span>'}}
+async function checkHttps(){let out=[];for(const d of ['schneider.thanhdatelectric.com','ls.thanhdatelectric.com','chint.thanhdatelectric.com']){try{await fetch('https://'+d+'/',{mode:'no-cors'});out.push(d+': <span class="ok">HTTPS mở được</span>')}catch(e){out.push(d+': <span class="warn">chờ chứng chỉ</span>')}}$('rHttps').innerHTML=out.join('<br>')}
+function checkAll(){checkWeb('stSchneider','schneider.thanhdatelectric.com');checkWeb('stLS','ls.thanhdatelectric.com');checkWeb('stChint','chint.thanhdatelectric.com');checkHttps()}
+function saveApi(){localStorage.setItem('tdlApi',$('api').value.trim());localStorage.setItem('tdlPin',$('pin').value.trim());$('apiMsg').textContent='Đã lưu kết nối trên trình duyệt này.'}
+async function testApi(){const u=$('api').value.trim(),p=$('pin').value.trim();if(!u||!p){$('apiMsg').textContent='Thiếu URL /exec hoặc PIN.';return}try{const r=await fetch(u+'?action=status&pin='+encodeURIComponent(p));$('apiMsg').textContent='API trả: '+(await r.text()).slice(0,300)}catch(e){$('apiMsg').textContent='Chưa gọi được API.'}}
+$('api').value=localStorage.getItem('tdlApi')||'';$('pin').value=localStorage.getItem('tdlPin')||'';checkAll();
 </script></body></html>

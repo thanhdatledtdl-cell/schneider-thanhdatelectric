@@ -56,7 +56,7 @@ def score(cand, sku, line):
         if tok.lower() in text: s += 5
     if "white background" in text or "studio" in text: s += 10
     if "?" in url: s -= 5
-    if url.lower().split("?")[0].endswith((".jpg", ".jpeg", ".png", ".webp")): s += 5
+    if url.lower().split("?")[0].endswith((".jpg", ".jpeg", ".png", ".svg")): s += 5
     return s
 
 def download(url):
@@ -103,7 +103,7 @@ def main():
         sku = p["sku"]
         if only and sku not in only:
             continue
-        dest_name = f"schneider-{sku.lower()}.webp"
+        dest_name = f"schneider-{sku.lower()}.svg"
         dest = os.path.join(IMG_DIR, dest_name)
         status, src, size, fsize = "LOI", "", "", 0
         cands = sorted(search_images(sku, p["line"]),
