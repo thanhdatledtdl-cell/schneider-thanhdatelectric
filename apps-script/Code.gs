@@ -146,7 +146,22 @@ function jsonOut_(obj) {
     .setMimeType(ContentService.MimeType.JSON);
 }
 
+
+function githubHealth_() {
+  var repo = 'thanhdatledtdl-cell/schneider-thanhdatelectric';
+  try {
+    var r = UrlFetchApp.fetch('https://api.github.com/repos/' + repo + '/commits/main', {muteHttpExceptions:true, headers:{'User-Agent':'ThanhDatElectric-App'}});
+    var data = JSON.parse(r.getContentText() || '{}');
+    var ngay = data.commit && data.commit.author && data.commit.author.date;
+    var tuoiNgay = ngay ? Math.floor((Date.now() - new Date(ngay).getTime()) / 86400000) : 999;
+    var mau = tuoiNgay <= 40 ? 'xanh' : (tuoiNgay <= 55 ? 'vang' : 'do');
+    return {ok:true, action:'githubHealth', repo:repo, commit_cuoi:ngay, tuoi_ngay:tuoiNgay, mau:mau,
+      thong_diep: mau==='xanh' ? 'GitHub on, workflow giu nhip moi thu Hai 05:00.' : 'Can commit giu nhip som.'};
+  } catch (err) { return {ok:false, action:'githubHealth', repo:repo, mau:'do', error:String(err && err.message || err)}; }
+}
+
 function doGet(e) {
+  if (e && e.parameter && e.parameter.action === 'githubHealth') return jsonOut_(githubHealth_());
   return jsonOut_({ ok: true, app: 'WEB_SCHNEIDER_THANHDATELECTRIC_APP', message: 'API san sang, dung POST kem PIN.' });
 }
 
@@ -157,6 +172,7 @@ function doPost(e) {
     if (!pin) return jsonOut_({ ok: false, error: 'Chua dat APP_PIN trong Script Properties.' });
     if (String(body.pin || '') !== String(pin)) return jsonOut_({ ok: false, error: 'Sai ma PIN.' });
     var ss = SpreadsheetApp.getActive();
+    if (body.action === 'githubHealth') return jsonOut_(githubHealth_());
     if (body.action === 'status') {
       return jsonOut_({ ok: true, san_pham: docBang_('SAN_PHAM').length,
         bai_viet: docBang_('BAI_VIET').length, danh_muc: docBang_('DANH_MUC').length });
